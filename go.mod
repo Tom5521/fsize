@@ -1,6 +1,6 @@
 module github.com/Tom5521/fsize
 
-go 1.24.2
+go 1.25.0
 
 require (
 	github.com/Tom5521/go-locale v0.0.0-20251005201537-e1473417e984
@@ -59,6 +59,6 @@ require (
 	github.com/xo/terminfo v0.0.0-20220910002029-abceb7e1c41e // indirect
 	go.yaml.in/yaml/v3 v3.0.4 // indirect
 	golang.org/x/exp v0.0.0-20251219203646-944ab1f22d93 // indirect
-	golang.org/x/text v0.32.0 // indirect
+	golang.org/x/text v0.39.0 // indirect
 	gopkg.in/check.v1 v1.0.0-20190902080502-41f04d3bba15 // indirect
 )
